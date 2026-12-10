@@ -1690,7 +1690,7 @@ export const servicesData: Record<string, ServiceData> = {
     h1: "White Glove Movers in Las Vegas",
     ctaHeading: "Schedule a White-Glove Walkthrough",
     ctaLabel: "Schedule a Walkthrough",
-    ctaSupport: "A move coordinator walks your home or project with you, notes every item that needs special handling, and builds a written plan before moving day.",
+    ctaSupport: "A move coordinator walks your home or project with you, in person or by virtual walkthrough, notes every item that needs special handling, and builds a written plan before moving day.",
     ctaSecondary: "Get a Free Quote",
     content: {
       intro: "White glove moving at Umbrella Movers is built around you, not a fixed package. You choose the services you want, from floor and wall protection and custom packing to room-by-room placement and unpacking, and we tailor the move to your home, your timeline, and your belongings. Every plan is confirmed in writing before move day, and the same crew that loads your belongings is the crew that places them in your new home. It is the service we run for estates in The Ridges and Summerlin, for designer cabinetry deliveries into new builds, and for homes where the furniture, art, and electronics are worth doing right.",
@@ -1708,7 +1708,7 @@ export const servicesData: Record<string, ServiceData> = {
         {
           heading: "What White Glove Moving Includes",
           body: [
-            "Every white glove move starts with an in-home walkthrough. A move coordinator goes room by room with you, documents high-value and fragile items, checks doorways, stairs, elevators, and access points, and turns that into a written plan with crew size, truck count, and materials.",
+            "Every white glove move starts with a walkthrough, in your home or virtually if you prefer. A move coordinator goes room by room with you, documents high-value and fragile items, checks doorways, stairs, elevators, and access points, and turns that into a written plan with crew size, truck count, and materials.",
             "On moving day the crew protects the home before touching furniture. That means floor runners on hard surfaces, carpet shield, padded doorway and jamb protection, wall corner guards on tight turns, and elevator pads where a building requires them. The same protection goes down at the destination before the first item is carried in.",
             "Items are wrapped and packed to match their value: custom packing and double-boxing for art and mirrors, blanket wrap and stretch wrap on every furniture piece, screen protection for TVs, and hardware bagged and labeled so reassembly is straightforward. Gym equipment, safes, and oversized pieces are disassembled where appropriate and moved with the right equipment."
           ]
@@ -1748,7 +1748,7 @@ export const servicesData: Record<string, ServiceData> = {
         }
       ],
       features: [
-        "In-home walkthrough and written move plan",
+        "In-home or virtual walkthrough and written move plan",
         "Floor runners, carpet shield, doorway, wall corner, and elevator protection at both homes",
         "Custom packing and double-boxing for art, mirrors, and fragile pieces",
         "Blanket wrap and stretch wrap on every furniture piece",
@@ -1763,7 +1763,7 @@ export const servicesData: Record<string, ServiceData> = {
         "Same crew from load to unload, with a final walkthrough"
       ],
       process: [
-        { title: "Walkthrough", description: "A move coordinator walks your home, documents specialty items, checks access at both ends, and delivers a written plan and quote." },
+        { title: "Walkthrough", description: "A move coordinator walks your home in person or virtually, documents specialty items, checks access at both ends, and delivers a written plan and quote." },
         { title: "Coordination", description: "Gate access, COIs, elevator reservations, and building rules are handled with your HOA or building before moving day." },
         { title: "Protect and Pack", description: "The crew protects floors, doorways, and walls, then wraps, packs, and labels everything to match its value." },
         { title: "Place and Walk Through", description: "The same crew unloads room by room, places furniture, unpacks to your chosen level, clears our materials, and walks the home with you." }
@@ -1776,7 +1776,7 @@ export const servicesData: Record<string, ServiceData> = {
       faqs: [
         {
           question: "What is the difference between white glove moving and a standard move?",
-          answer: "A standard move loads, transports, and unloads your belongings. A white glove move is customized to your home. It starts with an in-home walkthrough, then you choose from services such as full protection of floors, doorways, and walls at both homes, custom packing matched to the value of each item, a written inventory of specialty pieces, and room-by-room placement and unpacking. The services you select are confirmed in a written plan before move day, and the same crew handles the load and the unload."
+          answer: "A standard move loads, transports, and unloads your belongings. A white glove move is customized to your home. It starts with an in-home or virtual walkthrough, then you choose from services such as full protection of floors, doorways, and walls at both homes, custom packing matched to the value of each item, a written inventory of specialty pieces, and room-by-room placement and unpacking. The services you select are confirmed in a written plan before move day, and the same crew handles the load and the unload."
         },
         {
           question: "Do you handle fine art, antiques, and mirrors?",
@@ -1796,7 +1796,7 @@ export const servicesData: Record<string, ServiceData> = {
         },
         {
           question: "How do I get a white glove quote?",
-          answer: "Schedule a walkthrough. A move coordinator visits your home or project site, documents what needs special handling, and sends a written plan and quote. There is no charge for the walkthrough."
+          answer: "Schedule a walkthrough. A move coordinator visits your home or project site, or walks it with you virtually if you prefer, documents what needs special handling, and sends a written plan and quote. There is no charge for the walkthrough."
         }
       ]
     },
