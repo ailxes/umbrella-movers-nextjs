@@ -38,6 +38,9 @@ export interface ServiceData {
     intro: string;
     introLinks?: InternalLink[]; // Links to embed in intro paragraph
     features: string[];
+    featuresHeading?: string; // Overrides the default "What's Included" H2 above the features list
+    featuresIntro?: string[]; // Optional paragraphs between the features H2 and the list
+    featuresListHeading?: string; // Optional H3 directly above the features list
     process: {
       title: string;
       description: string;
@@ -1679,7 +1682,7 @@ export const servicesData: Record<string, ServiceData> = {
   "white-glove-moving": {
     slug: "white-glove-moving",
     title: "White Glove Movers",
-    shortDescription: "A defined, protection-first moving service for luxury homes, high-value furnishings, art, and specialty deliveries across Las Vegas. Full packing, floor and wall protection, room-by-room placement, and the same crew from load to unload.",
+    shortDescription: "A customized, protection-first moving service for luxury homes, high-value furnishings, art, and specialty deliveries across Las Vegas. Choose from full packing, floor and wall protection, room-by-room placement, and more, with the same crew from load to unload.",
     image: "/images/white-glove-moving.png",
     heroImage: "/images/move1-truck.jpeg",
     metaTitle: "White Glove Movers Las Vegas",
@@ -1690,7 +1693,13 @@ export const servicesData: Record<string, ServiceData> = {
     ctaSupport: "A move coordinator walks your home or project with you, notes every item that needs special handling, and builds a written plan before moving day.",
     ctaSecondary: "Get a Free Quote",
     content: {
-      intro: "White glove moving at Umbrella Movers is a defined service, not a label. It means every surface in your home is protected before the first item moves, every piece is packed and wrapped to match its value, and the same crew that loads your belongings is the crew that places them in your new home. It is the service we run for estates in The Ridges and Summerlin, for designer cabinetry deliveries into new builds, and for homes where the furniture, art, and electronics are worth doing right.",
+      intro: "White glove moving at Umbrella Movers is built around you, not a fixed package. You choose the services you want, from floor and wall protection and custom packing to room-by-room placement and unpacking, and we tailor the move to your home, your timeline, and your belongings. Every plan is confirmed in writing before move day, and the same crew that loads your belongings is the crew that places them in your new home. It is the service we run for estates in The Ridges and Summerlin, for designer cabinetry deliveries into new builds, and for homes where the furniture, art, and electronics are worth doing right.",
+      featuresHeading: "Build Your Custom White Glove Move",
+      featuresIntro: [
+        "No two homes are the same, so no two moves should be either.",
+        "Select the services that matter to you. Each move is tailored to your home, your timeline and your belongings, then confirmed in a written plan before move day."
+      ],
+      featuresListHeading: "Your White Glove Options",
       introLinks: [
         { text: "protection-first standards", url: "/why-choose-us", context: "Read about our" },
         { text: "high-rise condo moving", url: "/services/high-rise-moving", context: "For tower moves with freight elevators and COIs, see our" }
@@ -1767,7 +1776,7 @@ export const servicesData: Record<string, ServiceData> = {
       faqs: [
         {
           question: "What is the difference between white glove moving and a standard move?",
-          answer: "A standard move loads, transports, and unloads your belongings. White glove moving adds an in-home walkthrough and written plan, full protection of floors, doorways, and walls at both homes, custom packing matched to the value of each item, a written inventory of specialty pieces, room-by-room placement and unpacking, and the same crew from load to unload."
+          answer: "A standard move loads, transports, and unloads your belongings. A white glove move is customized to your home. It starts with an in-home walkthrough, then you choose from services such as full protection of floors, doorways, and walls at both homes, custom packing matched to the value of each item, a written inventory of specialty pieces, and room-by-room placement and unpacking. The services you select are confirmed in a written plan before move day, and the same crew handles the load and the unload."
         },
         {
           question: "Do you handle fine art, antiques, and mirrors?",

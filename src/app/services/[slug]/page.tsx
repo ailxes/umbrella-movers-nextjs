@@ -171,7 +171,15 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
                 {/* Features */}
                 {service.content.features.length > 0 && (
                   <div className="mb-10">
-                    <h2 className="text-2xl font-bold mb-4">What&apos;s Included</h2>
+                    <h2 className="text-2xl font-bold mb-4">
+                      {service.content.featuresHeading ?? "What's Included"}
+                    </h2>
+                    {service.content.featuresIntro?.map((para, i) => (
+                      <p key={i} className="text-muted-foreground leading-relaxed mb-4">{para}</p>
+                    ))}
+                    {service.content.featuresListHeading && (
+                      <h3 className="text-xl font-semibold mt-6 mb-4">{service.content.featuresListHeading}</h3>
+                    )}
                     <ul className="space-y-3">
                       {service.content.features.map((feature, i) => (
                         <li key={i} className="flex items-start gap-3">
