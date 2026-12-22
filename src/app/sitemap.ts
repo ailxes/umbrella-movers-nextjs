@@ -4,6 +4,7 @@ import { servicesData } from "@/data/services";
 import { blogPosts } from "@/data/blogPosts";
 import { destinationsData } from "@/data/destinations";
 import { recentMoves } from "@/data/recentMoves";
+import { publishedCommunities } from "@/data/seniorCommunities";
 
 const BASE_URL = "https://www.umbrellamovers.com";
 
@@ -57,5 +58,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticPages, ...locationPages, ...servicePages, ...blogPages, ...destinationPages, ...recentMovePages];
+  // Drafts stay out of the sitemap, and the hub joins once a community is published.
+  const seniorCommunityPages = publishedCommunities.length === 0 ? [] : [
+    { url: `${BASE_URL}/senior-communities`, lastModified: new Date(), changeFrequency: "monthly" as const, priority: 0.8 },
+    ...publishedCommunities.map((community) => ({
+      url: `${BASE_URL}/senior-communities/${community.slug}`,
+      lastModified: new Date(community.lastVerified),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ];
+
+  return [...staticPages, ...locationPages, ...servicePages, ...blogPages, ...destinationPages, ...recentMovePages, ...seniorCommunityPages];
 }

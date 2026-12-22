@@ -1874,15 +1874,22 @@ export const servicesData: Record<string, ServiceData> = {
       introLinks: [
         { text: "downsizing guide for seniors", url: "/blog/downsizing-tips-seniors", context: "Planning ahead? Read our" }
       ],
+      featuresHeading: "Build Your Custom Senior Move",
+      featuresIntro: [
+        "Every service below is optional. Some families want us to handle everything, and others only need the heavy furniture moved.",
+        "Choose what helps and leave out the rest. We customize each move and confirm your choices in the written estimate, so you are not paying for services you do not need. Whatever you choose, the same background-checked crew stays with your move from start to finish."
+      ],
+      featuresListHeading: "Available Senior Moving Services",
       features: [
-        "Patient, respectful handling with no rushing on move day",
-        "55+ community gate access, timing, and elevator coordination",
+        "Packing, from a few fragile items to the whole home",
+        "Unpacking, as much or as little as you want",
+        "Furniture placement and arrangement in the new home",
+        "Gate access, move time, and elevator coordination with the community",
         "Downsizing moves where only part of the home is coming",
         "Storage coordination when the new place is not ready yet",
-        "Packing and unpacking, including full white-glove service",
-        "Furniture placement and arrangement in the new home",
-        "Medical equipment and hospital beds moved and set up",
-        "Same crew from start to finish, background-checked"
+        "Medical equipment and hospital bed moving and setup",
+        "White glove options for art, antiques, and high-value pieces",
+        "Removal of the packing materials we brought"
       ],
       process: [
         {
@@ -1899,7 +1906,7 @@ export const servicesData: Record<string, ServiceData> = {
         },
         {
           title: "Set Up, Not Just Delivered",
-          description: "We place the furniture where you want it, unpack as much as you would like, and take away the packing materials we brought so you are not living around a stack of boxes."
+          description: "If you have chosen help at the new home, we place the furniture where you want it, unpack as much as you would like, and take away the packing materials we brought. If you would rather settle in on your own, that is fine too."
         }
       ],
       contentSections: [
@@ -1908,6 +1915,21 @@ export const servicesData: Record<string, ServiceData> = {
           body: [
             "Sun City Summerlin, Sun City Anthem, Siena, and the valley's other active adult communities each have their own rules: gate access lists, permitted move hours, elevator reservations, and where a truck is allowed to park. We handle that coordination with the community before move day rather than discovering it at the gate.",
             "The same applies to independent and assisted living residences, which usually have tighter move windows and a loading entrance that is not the front door."
+          ]
+        },
+        {
+          heading: "Independent living, assisted living, and memory care moves",
+          body: [
+            "Independent living is usually an apartment, so the main question is which furniture fits. Measure the new rooms, or ask the community for the floor plan, before deciding what comes along.",
+            "Assisted living rooms are often smaller, and some come with furniture. Ask the community what is already in the room and what residents may bring, then tell us what is going.",
+            "For memory care, check with the staff about what belongs in the room and the best time to arrive. If it suits your family, we can set up the room first, so familiar things are in place before your parent walks in."
+          ]
+        },
+        {
+          heading: "Moving a parent from out of state?",
+          body: [
+            "You do not have to fly in to plan the move. We can do the walkthrough with you on video, send the written estimate to whoever is coordinating, and keep one point of contact updated through move day.",
+            "Before the walkthrough, it helps to have the community's move-in contact, the floor plan or room measurements, and a list of what is staying, going, or being passed on to family."
           ]
         },
         {
@@ -1933,6 +1955,10 @@ export const servicesData: Record<string, ServiceData> = {
         }
       ],
       faqs: [
+        {
+          question: "Do I have to pay for packing or other services I do not need?",
+          answer: "No. Packing, unpacking, furniture placement, and our other senior moving services are optional. You tell us what you want help with, and we customize the move and the written estimate around that."
+        },
         {
           question: "Can you work with the rules at a 55+ community or assisted living residence?",
           answer: "Yes, and we confirm them in advance. Gate access lists, permitted move hours, elevator reservations, and truck parking get sorted with the community before move day, so the crew is not held up at the entrance."

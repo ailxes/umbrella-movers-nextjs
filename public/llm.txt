@@ -1,14 +1,14 @@
 # LLM.txt - AI-Readable Site Information
-# For: Simple Moving Labor - Las Vegas Moving Company
+# For: Umbrella Movers - Las Vegas Moving Company
 
 ## Site Overview
-Name: Simple Moving Labor
+Name: Umbrella Movers
 Type: Moving Company Website
 Location: Las Vegas, Nevada
 Primary Service Area: Las Vegas Valley, Henderson, North Las Vegas, Summerlin, Boulder City
 
 ## Business Description
-Simple Moving Labor is a professional moving company serving the Las Vegas metropolitan area. We provide residential and commercial moving services, packing services, piano moving, large item moving, and long-distance relocations.
+Umbrella Movers is a professional moving company serving the Las Vegas metropolitan area. We provide residential and commercial moving services, packing services, piano moving, large item moving, and long-distance relocations.
 
 ## Core Services
 - Local Moving: Full-service local moves within Las Vegas Valley
@@ -35,7 +35,7 @@ Simple Moving Labor is a professional moving company serving the Las Vegas metro
 - Sunrise Manor
 
 ## Contact Information
-Phone: (702) 966-3559
+Phone: (702) 533-2853
 Service Hours: 7 days a week
 
 ## Key Pages

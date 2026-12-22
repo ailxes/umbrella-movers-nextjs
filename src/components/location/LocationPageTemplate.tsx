@@ -15,6 +15,7 @@ import {
   ArrowRight
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { publishedCommunities } from "@/data/seniorCommunities";
 import { Card, CardContent } from "@/components/ui/card";
 import {
   Breadcrumb,
@@ -659,6 +660,27 @@ const LocationPageTemplate = ({ data }: LocationPageTemplateProps) => {
                   </p>
                 </div>
               )}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Senior community guides in this area */}
+      {publishedCommunities.some((c) => c.locationSlugs.includes(data.slug)) && (
+        <section className="py-8 md:py-12 bg-background border-t">
+          <div className="container mx-auto px-4">
+            <div className="max-w-4xl mx-auto">
+              <h2 className="text-lg font-semibold mb-3">Senior living moving guides in {data.locationName}</h2>
+              <ul className="space-y-2">
+                {publishedCommunities.filter((c) => c.locationSlugs.includes(data.slug)).map((community) => (
+                  <li key={community.slug}>
+                    <Link href={`/senior-communities/${community.slug}`} className="inline-flex items-center gap-2 text-primary hover:underline">
+                      <ArrowRight className="h-4 w-4" />
+                      Moving to {community.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </section>

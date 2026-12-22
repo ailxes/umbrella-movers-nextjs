@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import QuoteForm from "@/components/QuoteForm";
 import { servicesData, areasServed } from "@/data/services";
 import { recentMoves } from "@/data/recentMoves";
+import { publishedCommunities } from "@/data/seniorCommunities";
 import {
   Accordion, AccordionContent, AccordionItem, AccordionTrigger,
 } from "@/components/ui/accordion";
@@ -267,6 +268,28 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
                         ))}
                       </p>
                     )}
+                  </div>
+                )}
+
+                {/* Senior community guides (appears once the first one is published) */}
+                {slug === "senior-moving" && publishedCommunities.length > 0 && (
+                  <div className="mb-10">
+                    <h2 className="text-2xl font-bold mb-3">Senior Living Communities We Serve</h2>
+                    <p className="text-muted-foreground mb-4">Apartment sizes, access details, and planning notes from communities where our crews have worked.</p>
+                    <ul className="space-y-2">
+                      {publishedCommunities.map((community) => (
+                        <li key={community.slug}>
+                          <Link href={`/senior-communities/${community.slug}`} className="inline-flex items-center gap-2 text-primary hover:underline">
+                            <ArrowRight className="h-4 w-4" />Moving to {community.name}
+                          </Link>
+                        </li>
+                      ))}
+                      <li>
+                        <Link href="/senior-communities" className="inline-flex items-center gap-2 text-primary hover:underline">
+                          <ArrowRight className="h-4 w-4" />All senior living communities
+                        </Link>
+                      </li>
+                    </ul>
                   </div>
                 )}
 

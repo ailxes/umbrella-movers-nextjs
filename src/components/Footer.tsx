@@ -2,6 +2,7 @@
 import { Umbrella, ExternalLink } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import { servicesList } from "@/data/services";
+import { publishedCommunities } from "@/data/seniorCommunities";
 
 const Footer = () => {
   const pathname = usePathname();
@@ -101,6 +102,7 @@ const Footer = () => {
               ))}
               {[
                 { label: "Service Areas", href: "/locations" },
+                ...(publishedCommunities.length > 0 ? [{ label: "Senior Living Communities", href: "/senior-communities" }] : []),
                 { label: "Out-of-State Destinations", href: "/destinations" },
                 { label: "Moving Blog", href: "/blog" },
               ].map((link) => (
